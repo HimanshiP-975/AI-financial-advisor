@@ -1,0 +1,5 @@
+{
+  "name": "FinAI Advisor",
+  "description": "An AI-powered financial advisor that helps you manage income, expenses, debts, and goals with personalized recommendations.",
+  "requestFramePermissions": []
+}
